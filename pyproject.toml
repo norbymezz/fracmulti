@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "fracmulti"
+version = "0.1.0"
+description = "Analytical multiwell model based on Ozkan & Makhatova SPE-215031"
+authors = ["Norberto Mezzaucella <you@example.com>"]
+packages = [{ include = "fracmulti", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.13"
+numpy = "^1.26"
+scipy = "^1.12"
+matplotlib = "^3.8"
+pandas = "^2.2"
+plotly = "^5.19"
+streamlit = "^1.33"
+
+[tool.poetry.dev-dependencies]
+pytest = "^8.0"
+ipykernel = "^6.29"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
